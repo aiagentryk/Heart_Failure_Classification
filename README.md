@@ -58,6 +58,3 @@ Heart-Failure-Classification/
 ## Key Word
 
 **Machine Learning, Classification, Healthcare Data Analysis, Educational Assignment**
-
-
-This project is intended for educational and learning purposes.
