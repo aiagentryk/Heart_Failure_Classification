@@ -16,33 +16,33 @@ A practical machine learning classification project using the **Heart Failure Cl
 The complete workflow is:
 
 ```text
-Load Data
-↓
-Data Inspection
-↓
-EDA
-↓
-Missing-Value Check
-↓
-Duplicate Checking
-↓
-Class Distribution Analysis
-↓
-Train/Test Split
-↓
-Balance Training Data
-↓
-Feature Scaling
-↓
-Classification Models
-↓
-Model Evaluation
-↓
-Hyperparameter Tuning
-↓
-Optimized Model
-↓
-Final Selection
+        Load Data
+            ↓
+      Data Inspection
+            ↓
+           EDA
+            ↓
+     Missing-Value Check
+            ↓
+     Duplicate Checking
+            ↓
+  Class Distribution Analysis
+            ↓
+      Train/Test Split
+            ↓
+    Balance Training Data
+            ↓
+       Feature Scaling
+            ↓
+     Classification Models
+            ↓
+       Model Evaluation
+            ↓
+     Hyperparameter Tuning
+            ↓
+      Optimized Model
+            ↓
+      Final Selection
 ```
 
 ## Project Structure
